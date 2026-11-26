@@ -5,6 +5,8 @@ description: Control por foto de Nexus Flex — preparar las carpetas del día y
 
 # Control por foto (Nexus Flex)
 
+> **Modo código** (si ves `buscar` / `ejecutar` / `aplicar`): las herramientas que no estén a la vista se llaman como `nf.<nombre>(…)` dentro de `ejecutar`; las escrituras quedan solo simuladas hasta correr `aplicar` con el mismo código y la huella.
+
 Sirve para cualquier nodo y cualquiera de sus grupos logísticos. El servidor hace el trabajo foto por foto (lee el QR o la etiqueta con IA, busca o da de alta el envío sin duplicar, lo asigna y lo cierra en el día real, y le cuelga la foto). Vos guiás al usuario, mostrás lo que va a pasar y **no adivinás nada**: lo dudoso se pregunta.
 
 ## 0. Empezar: crear las carpetas

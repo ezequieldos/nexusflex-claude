@@ -5,6 +5,8 @@ description: Alta inicial de un nodo de Nexus Flex — migrar a la plataforma el
 
 # Alta inicial del nodo (Nexus Flex)
 
+> **Modo código** (si ves `buscar` / `ejecutar` / `aplicar`): las herramientas que no estén a la vista se llaman como `nf.<nombre>(…)` dentro de `ejecutar`; las escrituras quedan solo simuladas hasta correr `aplicar` con el mismo código y la huella.
+
 Nexus Flex es el software del nodo (marca blanca): el dueño trae su situación real sin pedirle nada a nadie. Vos le ahorrás completar la planilla: armás el alta con lo que ya tiene.
 
 ## 1. Juntar lo que tiene

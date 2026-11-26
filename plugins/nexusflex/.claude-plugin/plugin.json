@@ -1,7 +1,7 @@
 {
   "name": "nexusflex",
   "description": "Nexus Flex en Claude: el MCP (altas, consultas, control por foto; solo emite liquidaciones, sin cobros ni pagos) y las skills (control por foto, alta inicial del nodo) en un solo instalable.",
-  "version": "3.128.0",
+  "version": "3.129.0",
   "author": {
     "name": "Nexus Flex",
     "url": "https://nexusflex.com.ar"
@@ -19,7 +19,7 @@
         "NEXUSFLEX_MCP_ALLOW_WRITE": "true",
         "NEXUSFLEX_MCP_ALLOW_PRECIOS": "false",
         "NEXUSFLEX_CARPETA_FOTOS": "${user_config.carpeta_fotos}",
-        "NEXUSFLEX_MCP_MODO": "clasico"
+        "NEXUSFLEX_MCP_MODO": "codigo"
       }
     }
   },
