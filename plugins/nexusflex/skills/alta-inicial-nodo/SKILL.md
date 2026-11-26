@@ -35,3 +35,6 @@ Saldos: monto positivo + sentido. Vendedor «Nos debe» = envíos que no pagó; 
 En **🏢 Datos del nodo** está la tarjeta **Primeros pasos**: subir el logo, la dirección del depósito y vincular Mercado Libre como Mensajería Flex. Manual con video: https://nexusflex.com.ar/manual-nodos/
 
 Si prefiere hacerlo a mano: en Datos del nodo → 📥 Alta inicial baja la planilla de su nodo, la completa y la sube él mismo (mismo resultado).
+
+
+Si la herramienta no aparece directa (modo código), llamala como `nf.<nombre>` dentro de `ejecutar` (buscala con `buscar`): `ejecutar` muestra qué haría y `aplicar` lo hace, con la huella que te dio `ejecutar`; las de plata (liquidacion_emitir, saldo_inicial_nodos_confirmar, alta_nodo_confirmar, etc.) se llaman siempre como herramienta directa.
